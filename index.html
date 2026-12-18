@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>全球领先，中国第一 · 银河通用品牌公关策略提报（内部）</title>
+<title>全球领先 中国第一 · 银河通用品牌公关策略提报（内部）</title>
 <link crossorigin="" href="https://media.doubao.com" rel="preconnect"/>
 <link as="image" href="https://aka.doubaocdn.com/s/vSc2ZMp2VM" rel="preload"/>
 <link href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600&amp;family=Noto+Sans+SC:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
@@ -2124,7 +2124,7 @@ body.w39{background:var(--paper);color:var(--body);line-height:1.95;letter-spaci
 body.w39 .wrap>section:not(.aimp)>p,
 body.w39 .wrap>section:not(.aimp)>.claim,
 body.w39 .wrap>section:not(.aimp)>ul>li,
-body.w39 .wrap>section:not(.aimp)>ol>li{font-size:15.5px;line-height:1.95;letter-spacing:.014em;color:var(--body);max-width:44em}
+body.w39 .wrap>section:not(.aimp)>ol>li{font-size:16px;line-height:1.95;letter-spacing:.014em;color:var(--body);max-width:44em}
 body.w39 .wrap>section:not(.aimp)>p{margin:0 0 1.1em}
 body.w39 .wrap>section:not(.aimp) h2{font-family:var(--serif);font-weight:600;font-size:clamp(27px,3vw,35px);line-height:1.36;letter-spacing:.004em;color:var(--ink-2)}
 body.w39 .wrap>section:not(.aimp) h2 .dim{color:var(--acc-2);font-weight:600}
@@ -2142,7 +2142,7 @@ body.w39 .sec-no{font-family:var(--serif)}
   body.w39 .wrap>section:not(.aimp) h2{font-size:23px;line-height:1.46;letter-spacing:.01em}
   body.w39 .wrap>section:not(.aimp) h2 .dim{margin-right:.22em}
   body.w39 .wrap>section:not(.aimp) h3{font-size:12px;letter-spacing:.14em}
-  body.w39 .wrap>section:not(.aimp)>p,body.w39 .wrap>section:not(.aimp)>.claim,body.w39 .wrap>section:not(.aimp)>ul>li{font-size:15px;line-height:1.92;max-width:none}
+  body.w39 .wrap>section:not(.aimp)>p,body.w39 .wrap>section:not(.aimp)>.claim,body.w39 .wrap>section:not(.aimp)>ul>li{font-size:16px;line-height:1.92;max-width:none}
   body.w39 .wrap>section:not(.aimp) h3{margin:36px 0 12px}
 }
 
@@ -2767,7 +2767,21 @@ body.w39 .wrap>section:not(.aimp) .src,body.w39 .aimp .src,body.w39 .wrap>sectio
 <tr><td><b>② 关键词词条</b></td><td>给「有效作业小时」「WAM」「一脑多形」「长时程可靠性」各做一个词条：定义、论文、数据、FAQ、图。</td><td>搜索与问答里出现我们写的定义</td></tr>
 <tr><td><b>③ 季度 AI 审计</b></td><td>固定 50 个问题、主流模型，记录答案、引用的信源、错误与旧口径；把错漏反馈进事实库和权威信源。</td><td>季度报告看见错误率下降、引用我们信源的比例上升</td></tr>
 </tbody></table></div>
-<h3>五 · AI 叙事重点</h3>
+<h3>五 · 一段话怎样才被模型引用</h3>
+<p>模型摘走的是能独立成立的一段话，整篇文章它用不上。给公开页面写事实段，按四条格式改：</p>
+<div class="tw"><table><thead><tr><th>要求</th><th>怎么写</th><th>反例</th></tr></thead><tbody>
+<tr><td><b>长度</b></td><td>130–170 字一段，一段只讲一件事</td><td>口径、数字、免责挤成一整段</td></tr>
+<tr><td><b>首句</b></td><td>第一句直接给答案，用「X 是……」「X 指……」</td><td>先铺垫两句背景才进正题</td></tr>
+<tr><td><b>主语</b></td><td>写全名「银河通用」「G1 轮式双臂」，不写「我们」「它」</td><td>「我们在这条产线上连续跑了三个月」</td></tr>
+<tr><td><b>出处</b></td><td>段内至少一个数字、日期或可点开的原始来源</td><td>「业内领先」「大幅提升」</td></tr>
+</tbody></table></div>
+<p>页面这一侧再配三件一次性的技术活，少一件，上面的字就白写：</p>
+<ul>
+<li><b>llms.txt：</b>官网根目录放一份给模型看的站点目录，列清事实库、词条、论文、新闻稿的入口。</li>
+<li><b>结构化数据：</b>公司、产品、论文、活动页加 JSON-LD 标记，让机器分得清哪段是公司名、日期、作者。</li>
+<li><b>放行 AI 爬虫：</b>robots.txt 写明 GPTBot、ClaudeBot、PerplexityBot、Google-Extended 的权限。要让模型读到就放行，不想让读就明确拒绝，不靠猜。</li>
+</ul>
+<h3>六 · AI 叙事重点</h3>
 <ul>
 <li><b>工业与医药：</b>只用作业时长、验收标准、稳定交付率说话；回本周期由客户按自己的口径核算。</li>
 <li><b>消费与文旅：</b>现场体验只做在事实层上，数字一个不改。</li>
@@ -3402,9 +3416,22 @@ body.w39 .wrap>section:not(.aimp) .src,body.w39 .aimp .src,body.w39 .wrap>sectio
 <li>作业档案、第三方作业公证、全球复现者名录，三份材料随时可取。</li>
 <li>所有数字带口径与时点，不给未披露的财务数据；记者核对得越快，引用得越放心。</li>
 </ul>
-<h3>三 · 海外三步</h3>
+<h3>三 · 记者包：官网一个页面放齐八样</h3>
+<p>记者决定写不写，先看能不能在官网三分钟内找到能用的材料。这页做一次，之后每篇稿子都省半小时，也少一轮来回确认。</p>
+<div class="tw"><table><thead><tr><th>#</th><th>放什么</th><th>标准</th></tr></thead><tbody>
+<tr><td>1</td><td>一段公司介绍</td><td>中英文各一版，记者能直接复制进稿子</td></tr>
+<tr><td>2</td><td>创始人简介与照片</td><td>高清可下载，附职务与可引用的原话</td></tr>
+<tr><td>3</td><td>Logo 包</td><td>SVG 与 PNG，浅底深底两套，写明用法</td></tr>
+<tr><td>4</td><td>产品与现场图</td><td>高清，带图注、拍摄时间与授权状态</td></tr>
+<tr><td>5</td><td>最近公开报道</td><td>按时间倒序，标媒体与日期</td></tr>
+<tr><td>6</td><td>公司基本事实</td><td>只写已披露的成立时间、融资轮次、团队规模</td></tr>
+<tr><td>7</td><td>媒体联系人</td><td>邮箱，不放表单，写明 24 小时内回复</td></tr>
+<tr><td>8</td><td>新闻稿与公告存档</td><td>按节点归档，与口径台账同一版本</td></tr>
+</tbody></table></div>
+<p><b>第一条邀约的六条硬标准：</b>读过对方最近五篇稿；有一个刚发生或即将发生的由头；只凭这封邮件就能写出完整一篇（数据、引语、可具名客户、联系方式）；主题行能直接当文章标题；正文 150 词以内；结尾有一句明确的请求（采访、独家、回应或引用）。六条缺一条，先不发。</p>
+<h3>四 · 海外三步</h3>
 <p>先工程师与学术社区，再垂直媒体与分析机构，最后主流财经科技；海外首发给无剪辑现场影像，不做自夸式英文改写。</p>
-<h3>四 · 媒体地图：八层，一季只打一层</h3>
+<h3>五 · 媒体地图：八层，一季只打一层</h3>
 <div class="tw"><table><thead><tr><th>层</th><th>找谁</th><th>给什么</th></tr></thead><tbody>
 <tr><td><b>央媒</b></td><td>人民日报、新华社、央视等</td><td>国家级可信节点：春晚全自主、CES 获奖、重点实验室</td></tr>
 <tr><td><b>财经</b></td><td>财经杂志、第一财经、证券与财经版面</td><td>工时表、口径定义、行业成本账；这一层最缺</td></tr>
@@ -3417,13 +3444,13 @@ body.w39 .wrap>section:not(.aimp) .src,body.w39 .aimp .src,body.w39 .wrap>sectio
 </tbody></table></div>
 <p><b>国际线：</b>ICRA 2026 维也纳 keynote、ICCV 2025 WAM 论文、CES 2027 Best of Innovation。还有 Any2Track Sim2Real 的开源复现，以及斯坦福等高校与 PI 的引用。<b>节奏：</b>Q1 财经 briefing，Q2 科技深度，Q3 垂类与行业案例，Q4 国际。每季只主攻一层，目的是让这一层真的被撬动，顺带省了预算。静默期照样要发声，只是换内容不换纪律：用技术与客户材料补位，不拿替代性的好消息去对冲，那种对冲会被读成心虚。</p>
 <p><b>媒体是通道，高管是内容源。</b>记者能写多深，取决于他能问到谁。高管排期按内容排，不按曝光量排：一个人一个月讲一次真判断，比一周三次露脸有用。</p>
-<h3>五 · 最大缺口是财经层：三条理由</h3>
+<h3>六 · 最大缺口是财经层：三条理由</h3>
 <ul>
 <li><b>估值在财经语境里被讨论，银河在那里缺可引用的闭环证据。</b>客户结构、复购、回款这些能被引用的证据还没成序列；故事讲得比账本快，这是最危险的一种状态。</li>
 <li><b>财经层和科技层的语言不通。</b>科技层听得懂 WAM、URA、RoboPSer；财经层只想知道收入质量、客户集中度、复购率、现金跑道。同一批事实要准备两套语言，不能拿技术稿给财经记者。</li>
 <li><b>财经层是第三方质疑的入口。</b>已经出现的质疑报道主要来自财经与商业媒体，财经记者的工作就是审成色。第一优先是把财经层的口径备好：准备一份可核验的进展序列，每个数字带时点与来源，不写辩护稿。</li>
 </ul>
-<h3>六 · 财经六家，六种给料</h3>
+<h3>七 · 财经六家，六种给料</h3>
 <div class="tw"><table><thead><tr><th>媒体</th><th>特点</th><th>给什么</th></tr></thead><tbody>
 <tr><td><b>财新</b></td><td>深度调查、信源交叉核实</td><td>可核验的信源与文件，不给通稿式素材</td></tr>
 <tr><td><b>第一财经</b></td><td>原创、在现场、建设性不煽动</td><td>现场与产业结合的选题</td></tr>
@@ -3433,7 +3460,7 @@ body.w39 .wrap>section:not(.aimp) .src,body.w39 .aimp .src,body.w39 .wrap>sectio
 <tr><td><b>投资界</b></td><td>创投视角，融资与 VC 动态</td><td>融资节点做垂直扩散</td></tr>
 </tbody></table></div>
 <p>先想给什么，再想认识谁。六家的给料方式不同，同一份通稿改三次覆盖不了六家。</p>
-<h3>七 · 访谈与选题：访谈为定义，不为曝光</h3>
+<h3>八 · 访谈与选题：访谈为定义，不为曝光</h3>
 <ul>
 <li><b>媒体分三层：</b>现象级对话打创始人思想，商业深度打行业判断，技术权威与国际线打路线验证。节奏 90 天递进：先立技术正统，再打商业深度，最后出海破圈；访谈跟融资节点联动，背书期打深度，静默期让历史访谈自然生长。</li>
 <li><b>采访预案三件：</b>问题地图（按敏感度分三档，每档备一个答法）、必讲三点（不超过三点）、禁讲三条（股权结构、关联交易、上市安排，统一答「请以公司正式披露为准，我这边不掌握相关信息」）。禁讲三条要提前给到受访人本人，不临场提醒。</li>
@@ -3448,17 +3475,17 @@ body.w39 .wrap>section:not(.aimp) .src,body.w39 .aimp .src,body.w39 .wrap>sectio
 </ul>
 </li>
 </ul>
-<h3>八 · 四条质疑线索：媒体来问时怎么接</h3>
+<h3>九 · 四条质疑线索：媒体来问时怎么接</h3>
 <div class="tw"><table><thead><tr><th>线索</th><th>质疑点</th><th>怎么处理</th></tr></thead><tbody>
 <tr><td><b>36 氪「第四波」实地走访</b><br/>2026-11-26</td><td>舱内除一台轮式 Galbot 外还配一名工作人员，整体观感是展示干活多、赚钱少</td><td>先核实事实。如果确实有人值守，就说清值守的角色是运维、异常处理还是合规要求；不否认、不狡辩、不说成完全无人。</td></tr>
 <tr><td><b>观察者网</b><br/>2026-12-05《被同行质疑制造虚假收入，银河通用撑得起 200 亿估值吗？》</td><td>质疑收入成色</td><td>关于收入成色的公开辩解，可能被放大成招股书注释或问询函引子。不逐条辩解，把可披露的进展做成序列，让记者下次写的时候有可引用字段，不只有形容词。</td></tr>
 <tr><td><b>北京商报</b><br/>2026-12-09 苏商银行付一夫提三门槛</td><td>工程稳定性、成本经济性、现场适配难度</td><td>这三条应该主动讲：761 天与 100 万小时对工程稳定性；客户可披露口径下的单均耗时与人力配置变化对成本经济性；不改造现场对现场适配难度。把别人的质疑变成我们的议程。</td></tr>
 <tr><td><b>澎湃</b><br/>2026-09-15「具身智能行业信任机制的一次压力测试」</td><td>行业层评价，不针对银河一家</td><td>行业层评价走更严复核。王鹤的半官方身份会让我们的回应被当成行业表态，不轻易接行业表态。</td></tr>
 </tbody></table></div>
-<h3>九 · 度量三个指标</h3>
+<h3>十 · 度量三个指标</h3>
 <p>主动引用次数、关键词被复述次数、深度选题共建数。发稿量不进考核。</p>
 
-<h3>十 · 30 天建资源法：把该找的人找对，把给料包做出来</h3>
+<h3>十一 · 30 天建资源法：把该找的人找对，把给料包做出来</h3>
 <div class="tw"><table><thead><tr><th>周</th><th>动作</th><th>产出</th></tr></thead><tbody>
 <tr><td><b>第 1 周</b></td><td>盘记者建档：把过去 12 个月写过银河、写过赛道、写过竞品的记者全部拉出来，按八层归类；看他们最近写什么、关心什么、忌讳什么</td><td>跑口档案与分层名单</td></tr>
 <tr><td><b>第 2 周</b></td><td>约咖啡，只听不发稿；问三个问题：你怎么看这个赛道、你觉得银河缺什么料、你不写我们的原因是什么</td><td>问题清单，不是稿子</td></tr>
@@ -3466,7 +3493,7 @@ body.w39 .wrap>section:not(.aimp) .src,body.w39 .aimp .src,body.w39 .wrap>sectio
 <tr><td><b>第 4 周</b></td><td>把跑口档案、选题库、给料包模板固化，约定季度体检</td><td>可重复执行的给料机制</td></tr>
 </tbody></table></div>
 <p>30 天不追发稿量，验收三样：一张分层记者档案、一次不催稿的采访调研、一套可复用的给料包模板。覆盖数量按实际盘点报告，不设硬指标；要让记者知道遇到这个题该找谁、能拿到什么、多久能核完。</p>
-<h3>十一 · 给料三档与独家规则</h3>
+<h3>十二 · 给料三档与独家规则</h3>
 <div class="tw"><table><thead><tr><th>档</th><th>给谁</th><th>给什么</th><th>纪律</th></tr></thead><tbody>
 <tr><td><b>公开档</b></td><td>所有媒体</td><td>通稿、官网、公开报告、公开数据</td><td>口径统一，带时点与出处</td></tr>
 <tr><td><b>定向档</b></td><td>深度记者、分析师、垂类媒体</td><td>作业样本、字段表、客户案例细节、现场素材</td><td>进口径台账，标允许受众与禁用语境，法务与 IR 会签</td></tr>
