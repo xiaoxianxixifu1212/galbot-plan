@@ -4931,6 +4931,53 @@ section.arrive .sec-head::before,div.aimp.arrive .sec-head::before{width:100%}
   .hb-img{transition:opacity .3s}
   .sec-head::before{transition:none}
 }
+/* ---------- 左侧目录栏：改为纸白索引，不再乌黑 ---------- */
+body.w39 .w-side{
+  background:linear-gradient(180deg,#FFFFFF 0%,#FCFAF6 58%,#F7F4ED 100%);
+  border-right:1px solid rgba(18,22,27,.09);
+  box-shadow:26px 0 60px -50px rgba(9,22,44,.55);color:#3E4A5C}
+body.w39 .w-side::before{display:none}
+body.w39 .ws-brand img{filter:none;opacity:.92}
+body.w39 .ws-brand span{color:rgba(18,22,27,.45);border-left-color:rgba(18,22,27,.12)}
+body.w39 .ws-tag{color:#33517C;background:rgba(46,91,255,.06);border-color:rgba(46,91,255,.16)}
+body.w39 .ws-tag i{background:#12B886;box-shadow:0 0 0 3px rgba(18,184,134,.13)}
+body.w39 .ws-track{background:rgba(18,22,27,.09)}
+body.w39 .ws-track i{background:linear-gradient(90deg,#2E5BFF,#39C6B4)}
+body.w39 .ws-progress span{color:rgba(18,22,27,.42)}
+body.w39 .ws-group{color:rgba(18,22,27,.38)}
+body.w39 .ws-group::after{background:rgba(18,22,27,.08)}
+body.w39 .ws-nav a{color:#4B5867}
+body.w39 .ws-nav a i{color:#98A5B6}
+body.w39 .ws-nav a:hover{color:#0F1C2E;background:rgba(18,22,27,.045)}
+body.w39 .ws-nav a.on{color:#0F1C2E;font-weight:600;background:linear-gradient(90deg,rgba(46,91,255,.1),rgba(46,91,255,.02))}
+body.w39 .ws-nav a.on i{color:#2E5BFF}
+body.w39 .ws-nav a.on::before{background:#2E5BFF}
+body.w39 .ws-nav{scrollbar-color:rgba(18,22,27,.18) transparent}
+body.w39 .ws-nav::-webkit-scrollbar-thumb{background:rgba(18,22,27,.16)}
+body.w39 .ws-foot{color:rgba(18,22,27,.4);border-top-color:rgba(18,22,27,.08)}
+body.w39 .ws-foot b{color:#1D2735}
+
+/* 封面区间的侧栏：回到深色，和照片连成一块 */
+body.w39 .w-side{transition:background .5s ease,box-shadow .5s ease,border-color .5s ease}
+body.w39 .w-side.in-hero{
+  background:linear-gradient(180deg,#0D1A2C 0%,#0B1626 58%,#08111E 100%);
+  border-right-color:rgba(150,185,240,.14);box-shadow:none}
+body.w39 .w-side.in-hero .ws-brand img{filter:invert(1) grayscale(1) brightness(1.08);opacity:.95}
+body.w39 .w-side.in-hero .ws-brand span{color:rgba(255,255,255,.55);border-left-color:rgba(255,255,255,.14)}
+body.w39 .w-side.in-hero .ws-tag{color:#CBDBF3;background:rgba(255,255,255,.07);border-color:rgba(160,195,255,.2)}
+body.w39 .w-side.in-hero .ws-track{background:rgba(255,255,255,.13)}
+body.w39 .w-side.in-hero .ws-progress span{color:rgba(255,255,255,.55)}
+body.w39 .w-side.in-hero .ws-group{color:rgba(162,188,224,.55)}
+body.w39 .w-side.in-hero .ws-group::after{background:rgba(160,190,235,.14)}
+body.w39 .w-side.in-hero .ws-nav a{color:#A9BAD0}
+body.w39 .w-side.in-hero .ws-nav a i{color:#6C80A0}
+body.w39 .w-side.in-hero .ws-nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+body.w39 .w-side.in-hero .ws-nav a.on{color:#fff;background:linear-gradient(90deg,rgba(70,118,255,.42),rgba(70,118,255,.1))}
+body.w39 .w-side.in-hero .ws-nav a.on i{color:#B7CBFF}
+body.w39 .w-side.in-hero .ws-nav::-webkit-scrollbar-thumb{background:rgba(255,255,255,.2)}
+body.w39 .w-side.in-hero .ws-foot{color:rgba(190,208,234,.5);border-top-color:rgba(160,190,235,.14)}
+body.w39 .w-side.in-hero .ws-foot b{color:rgba(240,246,255,.85)}
+
 </style>
 <script id="rDockJs">
 (function(){
@@ -5103,6 +5150,17 @@ section.arrive .sec-head::before,div.aimp.arrive .sec-head::before{width:100%}
     el.classList.remove('arrive');
     t = setTimeout(function() { el.classList.add('arrive'); }, 420);
   }, true);
+
+  /* 侧栏：封面区间深色，进入正文后转纸白 */
+  var side = document.querySelector('.w-side');
+  var heroEl = document.querySelector('.hero.v98');
+  function syncSide() {
+    if (!side || !heroEl) return;
+    side.classList.toggle('in-hero', heroEl.getBoundingClientRect().bottom > 140);
+  }
+  window.addEventListener('scroll', syncSide, { passive: true });
+  window.addEventListener('resize', syncSide);
+  syncSide();
 })();
 </script>
 </body>
