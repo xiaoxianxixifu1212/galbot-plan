@@ -2354,6 +2354,18 @@ body.w39 .wrap>section:not(.aimp) .card:hover{transform:none}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}
   .hb-img{transition:none!important}
 }
+
+/* ---------- v118 封面：现场照片换新，按图裁切 ---------- */
+.hb-img.hb-k1{object-position:center 42%}
+.hb-img.hb-k2{object-position:center 38%}
+.hb-img.hb-k3{object-position:62% 42%}
+.hb-img.hb-k4{object-position:0% 55%}
+@media(max-width:768px){
+  .hb-img.hb-k1{object-position:center 30%}
+  .hb-img.hb-k2{object-position:center 34%}
+  .hb-img.hb-k3{object-position:64% 30%}
+  .hb-img.hb-k4{object-position:center 48%}
+}
 </style>
 </head>
 <body class="w39">
@@ -2369,10 +2381,10 @@ body.w39 .wrap>section:not(.aimp) .card:hover{transform:none}
 <!-- ================= 封面 ================= -->
 <header class="hero v98">
 <figure aria-label="现场画面" class="hb">
-<img alt="工业产线：S1 在工厂高位库工作站搬运料箱" class="hb-img on" decoding="async" fetchpriority="high" src="https://aka.doubaocdn.com/s/vSc2ZMp2VM"/>
-<img alt="网球对打：持拍发球" class="hb-img" decoding="async" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Jq79bzymdoMbnYxKvYAcAS7dn0H"/>
-<img alt="药房上架：货架取放" class="hb-img" decoding="async" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/T2bDbJ6zKoHNlXxmxeIczL2Cnoy"/>
-<img alt="太空舱：夜间点位运行" class="hb-img" decoding="async" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IPylbK2Vlo9bI0xLxwWcAfqXnue"/>
+<img alt="工业产线：工程师在仓库工作站调试轮式双臂机器人" class="hb-img on hb-k1" decoding="async" fetchpriority="high" src="https://aka.doubaocdn.com/s/DuyMTfks71"/>
+<img alt="网球对打：人形机器人持拍接球" class="hb-img hb-k2" decoding="async" src="https://aka.doubaocdn.com/s/xU5JwEYLfb"/>
+<img alt="药房上架：机器人在药架前取放" class="hb-img hb-k3" decoding="async" src="https://aka.doubaocdn.com/s/4GTrwyIMqC"/>
+<img alt="全球生态大会：舞台上的银河字标与人形机器人" class="hb-img hb-k4" decoding="async" src="https://aka.doubaocdn.com/s/WwVW22LTX2"/>
 <div aria-hidden="true" class="hb-veil"></div>
 <div aria-hidden="true" class="hb-grain"></div>
 </figure>
@@ -2395,9 +2407,9 @@ body.w39 .wrap>section:not(.aimp) .card:hover{transform:none}
 </div>
 <div class="hb-bar">
 <div class="hb-path"><span>阅读路径</span><a href="#cfoBrief">90 秒</a><i>·</i><a href="#sx">一页速览</a><i>·</i><a href="#s19">第 02 章 定位与表述</a><i>·</i><a href="#s7">第 03 章 达成路径</a><i>·</i><a href="#s26">第 09 章 十四维总览</a></div>
-<div class="hb-ctl"><span class="hb-cur">工业产线</span><div class="hb-dots"><b aria-label="工业产线" class="on" data-label="工业产线"></b><b aria-label="网球对打" data-label="网球对打"></b><b aria-label="药房上架" data-label="药房上架"></b><b aria-label="太空舱" data-label="太空舱"></b></div><button aria-label="暂停封面图集" class="hb-pause" type="button">暂停</button></div>
+<div class="hb-ctl"><span class="hb-cur">工业产线</span><div class="hb-dots"><b aria-label="工业产线" class="on" data-label="工业产线"></b><b aria-label="网球对打" data-label="网球对打"></b><b aria-label="药房上架" data-label="药房上架"></b><b aria-label="生态大会" data-label="生态大会"></b></div><button aria-label="暂停封面图集" class="hb-pause" type="button">暂停</button></div>
 </div>
-<div class="hb-src">图源：银河通用官网、公开渠道与赛事现场｜画面为现场记录，客户与场景口径以公司披露为准</div>
+<div class="hb-src">图源：银河通用官方公众号与公开渠道｜现场照片的客户与场景口径以公司披露为准</div>
 <div aria-hidden="true" class="hero-ticker"><div class="tk-track"><span><b>761</b><i>天</i>药房首店连续运行</span><span><b>100</b><i>万小时</i>工业累计全自主作业</span><span><b>230</b><i>+ 点位</i>太空舱 · 60 座城市</span><span><b>99</b><i>%</i>工业稳定交付率</span><span><b>6</b><i>轮</i>累计融资约 70 亿元量级</span><span><b>200</b><i>亿</i>最新估值（公开报道口径）</span><span><b>761</b><i>天</i>药房首店连续运行</span><span><b>100</b><i>万小时</i>工业累计全自主作业</span><span><b>230</b><i>+ 点位</i>太空舱 · 60 座城市</span><span><b>99</b><i>%</i>工业稳定交付率</span><span><b>6</b><i>轮</i>累计融资约 70 亿元量级</span><span><b>200</b><i>亿</i>最新估值（公开报道口径）</span></div></div>
 </header>
 <!-- ================= 导航 ================= -->
@@ -5164,9 +5176,11 @@ iframe#miaoda-html-comment{display:none !important;visibility:hidden !important;
     var cur = 0, timer = null, paused = false;
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+    var curLabel = document.querySelector('.hb-cur');
     function show(i) {
       cur = i;
       imgs.forEach(function(im, k) { im.classList.toggle('on', k === i); });
+      if (curLabel && dots[i]) curLabel.textContent = dots[i].getAttribute('data-label') || '';
       dots.forEach(function(d, k) {
         d.classList.toggle('on', k === i);
         d.setAttribute('aria-pressed', k === i ? 'true' : 'false');
