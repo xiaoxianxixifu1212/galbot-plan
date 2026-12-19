@@ -218,6 +218,35 @@ ol li::before{content:counter(n);left:0;top:0;width:auto;height:auto;background:
 .sample{margin-top:12px;background:#EFEBE3;border-radius:0;padding:15px 19px;font-size:12.5px;line-height:1.9;color:#2A2F36;max-width:none;border-left:2px solid rgba(34,64,111,.25)}
 .sample b{color:var(--ink)}
 
+/* 同行公开信号横评 */
+.pgap{margin:28px 0 32px;border:1px solid var(--line);background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 20px 54px -42px rgba(18,23,30,.55)}
+.pgap-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:18px 22px 14px;border-bottom:1px solid var(--line-2)}
+.pgap-h span{font-size:10px;letter-spacing:.2em;color:var(--accent);font-weight:700}
+.pgap-h b{font-family:var(--serif);font-size:20px;color:var(--ink);font-weight:600;line-height:1.4}
+.pgap-h i{margin-left:auto;font-style:normal;font-size:11px;color:var(--text-3)}
+.pgap-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pgap-side{padding:20px 22px 18px;min-width:0}
+.pgap-side+.pgap-side{border-left:1px solid var(--line-2)}
+.pgap-k{font-size:11px;letter-spacing:.18em;color:var(--text-3);margin-bottom:13px;font-weight:600}
+.pgap-ranks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pgap-rank{padding:14px 14px 12px;background:var(--paper);border-left:3px solid var(--accent)}
+.pgap-rank span{display:block;font-size:11.5px;color:var(--text-2);line-height:1.5}
+.pgap-rank b{display:inline-block;font-family:var(--serif);font-size:34px;line-height:1.05;margin-top:8px;color:var(--ink)}
+.pgap-rank em{font-style:normal;font-size:18px;font-weight:700;margin-left:7px;color:var(--accent);letter-spacing:-.01em}
+.pgap-rank small{display:block;margin-top:9px;font-size:10.5px;color:var(--text-3);line-height:1.55}
+.pgap-list{display:grid}
+.pgap-list>span{display:flex;align-items:center;gap:9px;padding:6px 0;border-bottom:1px solid var(--line-2);font-size:13px;line-height:1.6}
+.pgap-list>span>b{width:18px;font-size:11px;color:var(--text-3);font-weight:600}
+.pgap-list>span>i{margin-left:auto;font-style:normal;font-size:12px;color:var(--text-2);font-variant-numeric:tabular-nums}
+.pgap-list>span.on{color:var(--accent);font-weight:700;background:linear-gradient(90deg,rgba(34,64,111,.08),transparent);padding-left:7px;margin-left:-7px}
+.pgap-list>span.on>b,.pgap-list>span.on>i{color:var(--accent)}
+.pgap-note{font-size:12px;line-height:1.75;color:var(--text-2);margin-top:11px}
+.pgap-foot{padding:14px 22px;border-top:1px solid var(--line-2);background:var(--paper);font-size:12.5px;line-height:1.82;color:var(--text-2)}
+.pgap-foot b{color:var(--ink)}
+.pgap-foot u{text-decoration:none;border-bottom:1px solid var(--accent);color:var(--accent);font-weight:600}
+.pgap-src{padding:10px 22px 13px;font-size:10.5px;line-height:1.7;color:var(--text-3);border-top:1px dashed var(--line-2)}
+@media(max-width:760px){.pgap-grid{grid-template-columns:minmax(0,1fr)}.pgap-side+.pgap-side{border-left:0;border-top:1px solid var(--line-2)}.pgap-h b{font-size:18px}.pgap-h i{margin-left:0;width:100%}.pgap-rank b{font-size:30px}}
+
 /* 表格：只留横线，去斑马、去外框 */
 .tw{overflow-x:auto;margin:30px 0}
 table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:580px}
@@ -2612,7 +2641,67 @@ body.w39 .wrap>section:not(.aimp) .card:hover{transform:none}
 <tr><td><b>证据断点</b></td><td>看到 761 天、100 万小时、230+ 点位，但记成零散案例</td><td>证据按业务线存放，没有归入四个领先证明项：范式原创、连续运行、开源被复用、跨本体迁移</td><td>各项证据呈孤立状态，叠加后仍未形成「全球领先」的完整结论</td></tr>
 <tr><td><b>受众断点</b></td><td>资本记住估值，客户记住演示，公众记住网球和舞蹈</td><td>同一场发布对所有人讲同一套话，没有按对象给不同证据</td><td>传播形成热度，但缺少第三方主动复述「全球领先」</td></tr>
 </tbody></table></div>
-<p>三种认知互不连通：赛场和发布会传播量最高，能证明实际作业的证据最少；学术身份只在学术圈流通；资本语境仍以估值与融资叙事为主，技术代际尚未转译为资本语言，定价锚点仍停留在融资额与曝光热度上。单场事件都有声量，加在一起没有形成认知。</p><h3>行业比较标准正在变化</h3><p>行业从比较「发布了多少产品」转向比较「谁能在真实场景持续作业」。按出货量和营收排序是他人设定的规则；按单机连续运行时长、跨场景泛化与长时程可靠性比较，银河通用已有的证据更具说服力。品牌应走在竞争对手与资本市场前面，把「能上岗、能持续作业」定义成可核验的技术指标与场景标准，避免被动接受出货量排名，推动「有效作业小时」成为统一单位。</p><div class="tw" tabindex="0"><table aria-label="表格：热的一面"><thead><tr><th>热的一面</th><th>冷的一面</th></tr></thead><tbody>
+<p>三种认知互不连通：赛场和发布会传播量最高，能证明实际作业的证据最少；学术身份只在学术圈流通；资本语境仍以估值与融资叙事为主，技术代际尚未转译为资本语言，定价锚点仍停留在融资额与曝光热度上。单场事件都有声量，加在一起没有形成认知。</p>
+
+<style>
+.peer-slice{margin:34px 0 8px;border:1px solid var(--line);background:#fff;padding:24px 26px 18px}
+.ps-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:18px}
+.ps-head h3{margin:6px 0 0;padding:0;border:0;font-size:20px;line-height:1.5}
+.ps-head h3::before{display:none}
+.ps-k{font-size:10px;letter-spacing:.24em;color:var(--accent);font-weight:700}
+.ps-date{font-size:10px;color:var(--text-3);white-space:nowrap;letter-spacing:.06em}
+.ps-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:26px;align-items:start}
+.ps-sub{font-size:11px;color:var(--text-3);letter-spacing:.06em;margin-bottom:11px}
+.ps-row{display:grid;grid-template-columns:70px 1fr 62px;align-items:center;gap:10px;margin:7px 0;font-size:11.5px;line-height:1.4}
+.ps-row span:first-child{color:var(--text-2)}
+.ps-row.hl span:first-child{color:var(--ink);font-weight:700}
+.ps-track{position:relative;height:9px;background:var(--wash-2)}
+.ps-track::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line)}
+.ps-dot{position:absolute;top:50%;width:8px;height:8px;border-radius:50%;background:#9AA8BA;transform:translate(-50%,-50%);z-index:1}
+.ps-row.hl .ps-dot{width:11px;height:11px;background:var(--accent);box-shadow:0 0 0 4px rgba(34,64,111,.13)}
+.ps-val{text-align:right;font-variant-numeric:tabular-nums;color:var(--text-3);font-size:10.5px}
+.ps-row.hl .ps-val{color:var(--ink);font-weight:700}
+.ps-axis{display:flex;justify-content:space-between;margin:2px 62px 0 80px;font-size:9px;color:var(--text-3)}
+.ps-side{border-left:1px solid var(--line);padding-left:24px}
+.ps-sq-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:270px;margin:10px 0 12px}
+.ps-sq{aspect-ratio:1;background:var(--accent);position:relative}
+.ps-sq.gold{background:#B58A3A}.ps-sq.moss{background:#3F5C48}.ps-sq.slate{background:#7E8FA8}
+.ps-legend{display:flex;flex-wrap:wrap;gap:8px 12px;font-size:10.5px;color:var(--text-2);margin-bottom:10px}
+.ps-legend i{display:inline-block;width:8px;height:8px;margin-right:4px;vertical-align:0}
+.ps-call{font-family:var(--serif);font-size:16px;line-height:1.75;color:var(--ink);margin:4px 0 6px}
+.ps-call b{color:var(--accent)}
+.ps-note{font-size:10px;line-height:1.65;color:var(--text-3);border-top:1px solid var(--line-2);margin-top:16px;padding-top:10px}
+@media(max-width:760px){
+ .peer-slice{padding:18px 16px 14px}
+ .ps-head{display:block}.ps-date{margin-top:8px}
+ .ps-grid{grid-template-columns:1fr;gap:18px}
+ .ps-side{border-left:0;border-top:1px solid var(--line);padding:16px 0 0}
+ .ps-row{grid-template-columns:62px 1fr 56px;gap:8px}
+ .ps-axis{margin:2px 56px 0 70px}
+ .ps-sq-grid{max-width:240px}
+}
+</style>
+<figure class="peer-slice" aria-label="八家国内具身智能公司B站头部内容样本对照">
+<div class="ps-head"><div><div class="ps-k">PUBLIC SAMPLE · 同业切片</div><h3>曝光有了，记住的是表演</h3></div><div class="ps-date">采集日 2026-12-20</div></div>
+<div class="ps-grid">
+<div><div class="ps-sub">B站头部内容累计播放 · 八家国内友商（对数刻度）</div>
+<div class="ps-row"><span>宇树科技</span><div class="ps-track"><i class="ps-dot" style="left:99.0%"></i></div><span class="ps-val">1.07亿</span></div>
+<div class="ps-row"><span>众擎机器人</span><div class="ps-track"><i class="ps-dot" style="left:80.3%"></i></div><span class="ps-val">2564万</span></div>
+<div class="ps-row"><span>智元机器人</span><div class="ps-track"><i class="ps-dot" style="left:57.7%"></i></div><span class="ps-val">538万</span></div>
+<div class="ps-row"><span>松延动力</span><div class="ps-track"><i class="ps-dot" style="left:51.3%"></i></div><span class="ps-val">345万</span></div>
+<div class="ps-row hl"><span>银河通用</span><div class="ps-track"><i class="ps-dot" style="left:48.7%"></i></div><span class="ps-val">289万</span></div>
+<div class="ps-row"><span>优必选</span><div class="ps-track"><i class="ps-dot" style="left:44.8%"></i></div><span class="ps-val">221万</span></div>
+<div class="ps-row"><span>傅利叶智能</span><div class="ps-track"><i class="ps-dot" style="left:22.6%"></i></div><span class="ps-val">48万</span></div>
+<div class="ps-row"><span>星海图</span><div class="ps-track"><i class="ps-dot" style="left:8.6%"></i></div><span class="ps-val">18万</span></div>
+<div class="ps-axis"><span>10 万</span><span>100 万</span><span>1000 万</span><span>1 亿</span></div></div>
+<div class="ps-side"><div class="ps-sub">银河通用 · B站头部 14 条视频的议题构成</div>
+<div class="ps-sq-grid" aria-label="14条视频中，春晚5条、网球4条、街舞2条、运动会1条、节庆2条"><i class="ps-sq" title="网球：世界首次人机网球混双"></i><i class="ps-sq" title="网球：世界首次人机网球混双"></i><i class="ps-sq" title="网球：世界首次人机网球混双"></i><i class="ps-sq" title="网球：世界首次人机网球混双"></i><i class="ps-sq gold" title="春晚：上春晚/今宵/马年祝福"></i><i class="ps-sq gold" title="春晚：上春晚/今宵/马年祝福"></i><i class="ps-sq gold" title="春晚：上春晚/今宵/马年祝福"></i><i class="ps-sq gold" title="春晚：上春晚/今宵/马年祝福"></i><i class="ps-sq gold" title="春晚：上春晚/今宵/马年祝福"></i><i class="ps-sq moss" title="街舞：WRC / 大东北劲舞团"></i><i class="ps-sq moss" title="街舞：WRC / 大东北劲舞团"></i><i class="ps-sq slate" title="运动会：世界机器人运动会双金"></i><i class="ps-sq gold" title="春晚：盘核桃/今宵后续"></i><i class="ps-sq gold" title="春晚：盘核桃/今宵后续"></i></div>
+<div class="ps-legend"><span><i style="background:#B58A3A"></i>春晚/节庆 7</span><span><i style="background:#22406F"></i>网球 4</span><span><i style="background:#3F5C48"></i>街舞 2</span><span><i style="background:#7E8FA8"></i>运动会 1</span></div>
+<p class="ps-call">前 14 条里，<b>没有一条讲工厂、药房或连续运行</b>。</p></div>
+</div>
+<div class="ps-note">样本：2026-12-20 在 B站搜索各品牌，取前 42 条结果中的相关视频，按公开累计播放量排序；每家 14–27 条。该图是平台头部内容切片，不能替代全网声量、收入或出货量排名。八家为：银河通用、宇树科技、智元机器人、优必选、星海图、傅利叶智能、众擎机器人、松延动力。</div>
+</figure>
+<p>这组切片解释了前文的判断：银河的曝光量已经不低，头部内容把「会打球、上春晚」记得很牢；工厂、药房、连续运行的内容资产没有接上。后面的传播动作要补的是现场证据的头部内容，少加一场表演，多做一份可复核的现场记录。</p><h3>行业比较标准正在变化</h3><p>行业从比较「发布了多少产品」转向比较「谁能在真实场景持续作业」。按出货量和营收排序是他人设定的规则；按单机连续运行时长、跨场景泛化与长时程可靠性比较，银河通用已有的证据更具说服力。品牌应走在竞争对手与资本市场前面，把「能上岗、能持续作业」定义成可核验的技术指标与场景标准，避免被动接受出货量排名，推动「有效作业小时」成为统一单位。</p><div class="tw" tabindex="0"><table aria-label="表格：热的一面"><thead><tr><th>热的一面</th><th>冷的一面</th></tr></thead><tbody>
 <tr><td>2026 年上半年国内具身智能融资约 935 亿元，超过 2025 年全年；政策连续两年写入政府工作报告，国家级标准体系 2 月发布。</td><td>出货不等于上岗，部署后的运营率偏低。意向订单也不等于回款和复购。表演租赁和二手设备的报价已经在跌，同质化和价格战压缩毛利。</td></tr>
 </tbody></table></div><p>二级市场已经给过信号：同赛道公司上市后出现大幅回撤，也有公司在港股挂牌首日即破发。市场在寻找能证明持续运行能力的证据。行业评价标准还没统一时，可核验的技术代际、连续运行记录和第三方复现最具说服力；率先定义评价维度的公司，更可能获得定价权。</p><h3>诊断是否改善：三条判据</h3><ul>
 <li><b>首段判据</b>：行业媒体与分析机构写这个赛道时，第一段有没有出现公司名。</li>
@@ -3137,6 +3226,36 @@ body.w39 .wrap>section:not(.aimp) .card:hover{transform:none}
 <li>单步成功率 99%，连续 100 步整体成功率只剩约 37%。</li>
 <li>评测基准里 95%–97% 的成功率，加上相机位姿、光照、物体布局扰动后，普遍跌到 30% 以下。</li>
 </ul><p class="muted">对外引用任何成功率，必须同时给出测试条件、样本量和状态等级，不能把演示成功率和现场作业成功率放在一起说。判断一家公司，要看它在真实场景连续运行了多久、成功率是多少。</p><p class="src src-res"><b>大模型厂商进场这条线单独成篇，见 <a class="xref" href="#s27">第 09 章专题：大模型对具身智能的影响</a>。</b>OpenAI 拆掉机器人团队、Skydive 与 Sharpa 的反转、π₁ 发布、外滩大会四种判断，以及四层分工和四个必答问题，都放在第 09 章。</p>
+<h3>国内友商坐标系：交付、收入与注意力</h3>
+<div class="pgap" aria-label="银河通用与国内友商公开信号对照">
+ <div class="pgap-h"><span>PUBLIC SIGNAL BENCHMARK</span><b>银河通用的位置不弱，响声不够</b><i>2026-12-20 公开样本</i></div>
+ <div class="pgap-grid">
+  <div class="pgap-side">
+   <div class="pgap-k">行业账本</div>
+   <div class="pgap-ranks">
+    <div class="pgap-rank"><span>Q3 全球出货份额</span><b>#5</b><em>5.0%</em><small>Counterpoint · 全球人形机器人</small></div>
+    <div class="pgap-rank"><span>全尺寸收入份额</span><b>#3</b><em>9.2%</em><small>沙利文 · 2026H1</small></div>
+   </div>
+   <p class="pgap-note"><b>位置不弱：</b>在两个行业口径里，银河都在前五；更贴近其场景的“全尺寸具身智能”口径，收入进了前三，高于星动纪元和乐聚。</p>
+  </div>
+  <div class="pgap-side">
+   <div class="pgap-k">注意力账本 · B站头部内容累计播放</div>
+   <div class="pgap-list">
+    <span><b>1</b>宇树科技<i>1.07亿</i></span>
+    <span><b>2</b>众擎<i>2564万</i></span>
+    <span><b>3</b>智元<i>538万</i></span>
+    <span><b>4</b>松延动力<i>345万</i></span>
+    <span class="on"><b>5</b>银河通用<i>289万</i></span>
+    <span><b>6</b>优必选<i>221万</i></span>
+   </div>
+   <p class="pgap-note">八家样本中排第五。第01章已拆过：头部 14 条里没有一条讲工厂、药房或连续运行。曝光不低，记忆偏表演。</p>
+  </div>
+ </div>
+ <div class="pgap-foot"><b>同时看：</b>抖音 9–12 月高赞样本最高 1.6 万赞（智元 30.8 万、众擎 16.4 万、宇树 7.6 万）；百度资讯收录 101 条，与智元 105、星动纪元 114 同一档。<u>通稿量不低，差在能被人转发的工作现场。</u></div>
+ <p class="pgap-src">口径一：Counterpoint Q3 2026 全球人形机器人出货份额，前五合计 85%。口径二：沙利文《2026全球人形机器人市场研究报告》2026H1 全尺寸具身智能收入份额。口径三：B站 2026-12-20 公开搜索，八家品牌各取 14–27 条相关视频按累计播放排序（第01章同一批样本）。口径四：抖音 2026-09-01 至 12-20 高赞检索样本最高点赞。口径五：百度资讯同一关键词收录条数。五组样本都非全网监测，只作相对位置参考。</p>
+</div>
+<p>这组对照解释了银河当前最值得抢的位置。出货量排第五、全尺寸收入排第三，说明“能干活”不是短板；但B站八家样本只排第五，低于松延动力，抖音高赞头部也不在前列。银河并不缺曝光；曝光之后，外界记住的是表演，工作现场还没进入记忆。品牌公关如果继续加通稿，只会加在一条已经拥挤的赛道上。</p>
+<p>同行已经各自占词：宇树占“运动与大众破圈”，智元占“资本与量产”，优必选占“工业与上市公司”，众擎占“爆发力与表演”，云深处占“机器狗与巡检”。银河已经握住“大脑＋真实场景”的入口，下一步要把这个入口做成第三方可复核的作业标准，让“761 天、100 万盒、100 万小时”从公司自述变成媒体、客户和研报愿意直接引用的公共证据。</p>
 <h3>三条不宜照搬的做法</h3><ul>
 <li>不投入全民级舞台采购：一次性注意力无法换取行业位置。</li>
 <li>预算投向能复现的现场，不投炫技；总括性榜单叙事和参数对比评测不做。有明确范围、可核验的首创性事实照实讲，注明范围和出处，让事实去证明位置。</li>
@@ -3596,7 +3715,8 @@ body.w39 .wrap>section:not(.aimp) .card:hover{transform:none}
 <div><div class="sec-kicker">DIM 12 · FIRE · RISK</div><h2><span class="dim">火</span>守舆情：把高风险议题提前转为公开证据</h2></div>
 </div>
 <div class="claim">银河通用最重的负面在收入质量。2026 年 9–12 月的 33 条公开负面样本里，收入质量作为主议题或次议题出现于全部 33 条（100%），估值落差同现 100%，治理与股权同现 55%。舆情应对按「四张专项卡 + 四张底座卡」组织：先守收入质量，再守治理、估值与份额，演示、数据、模型替代、就业与安全作为底座。</div>
-<p class="src"><b>口径：</b>样本为 2026-09-01 至 12-20 公开可检索的 33 条负面/质疑文本（22 条原发、11 条转载）和 9 条公司声明转载。按「媒体层级 × 原创性 × 严重度」计分；当前残留热度按 30 天半衰期衰减。微博互动数、小红书原帖未纳入本次公开样本，文中数字只代表样本声量，不能外推全网。工具采用 SnowNLP 0.12.3 做标题情感校验，并参考开源舆情分析项目的「转发+评论+点赞」热度框架，平台互动缺失处以媒体层级代理。匿名材料的指控均为网传，公司否认并已报案，未见监管或司法结论，本方案不作为事实引用。</p>
+<p class="src"><b>口径：</b>样本为 2026-09-01 至 12-20 公开可检索的 33 条负面/质疑文本（22 条原发、11 条转载）和 9 条公司声明转载。按「媒体层级 × 原创性 × 严重度」计分；当前残留热度按 30 天半衰期衰减。微博互动数、小红书原帖未纳入本次公开样本，文中数字只代表样本声量，不能外推全网。工具采用 SnowNLP 0.12.3 做标题情感校验，并参考开源舆情分析项目的「转发+评论+点赞」热度框架，平台互动缺失处以媒体层级代理。匿名材料的指控均为网传，公司否认并已报案，未见监管或司法结论，本方案不作为事实引用。同行议题只作公开标题的定性对照，不纳入本样本计数。</p>
+<p>把银河放进同行的公开议题里看，宇树、优必选、星海图的争议更多围绕股价与理财、经营与产品、估值与同行摩擦。银河的 33 条样本里，收入质量与估值落差 100% 同现，治理与股权 55% 同现。负面条数未必最多，三条线互相带出的结构最靠近 IPO 红线，也更难用一篇声明解决。</p>
 <h3>一 · 舆情态势：一个元议题，三条长尾</h3>
 <div class="tw" tabindex="0"><table aria-label="表格：负面主题声量"><thead><tr><th>排序</th><th>负面主议题</th><th>样本数</th><th>期内声量占比</th><th>当前残留</th><th>最近出现</th><th>判断</th></tr></thead><tbody>
 <tr><td><b>1</b></td><td><b>收入质量：数采中心、关联交易、股东即客户</b></td><td>21 条（63.6%）</td><td>66.2%</td><td>59.0%</td><td>12-05</td><td>绝对主战场，9–12 月每月都有</td></tr>
