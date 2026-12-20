@@ -2757,14 +2757,24 @@ body.w39 .wrap>section:not(.aimp) .card:hover{transform:none}
 <div class="ix-row"><span>其他</span><div class="ix-track"><i class="ix-fill" style="width:50%"></i></div><b>15.0</b></div>
 </div>
 </div>
+<div class="ix-insights" aria-label="两张坐标图的结论">
+ <div class="ix-insight"><span class="ix-tag">估值坐标</span><b>200+ 亿元，与三家同处 200 亿档</b><em>智平方、星海图、自变量同在 200 亿元档；智元约 500 亿元，领先一个身位。</em></div>
+ <div class="ix-insight"><span class="ix-tag">出货坐标</span><b>5.0%，全球第 5</b><em>份额与 2026 上半年持平，排名从第 3 降到第 5；前五合计 85%。</em></div>
+</div>
 <div class="ix-note">口径说明：私募估值来自公开报道，不等于审计值、交易价或上市市值；宇树科技、优必选已上市，市值不放进私募估值对比。苏度科技为 2026-04 的 20 亿美元口径（约 134 亿元），9 月再融超 10 亿元后未披露新估值。出货份额来自 Counterpoint Research 2026 年第三季度全球人形机器人追踪报告。收入口径来自弗若斯特沙利文 2026H1 报告：整体人形机器人市场 5.5% 排第 4，全尺寸具身智能细分 9.2% 排第 3。</div>
 </div>
-<p>两张图放在一起看：银河通用已经进入估值前排和出货前五，两个坐标都不弱；变化发生在 2026 年下半年。上半年它以 5.0% 排第 3，第三季度份额没变，排名被优必选、加速进化挤到第 5。估值端同样，3 月的 200 亿元还是稀缺标的，到 11 月 200 亿元档已经挤进智元、智平方、星海图、自变量等多家。同档对手变多之后，决定先被记住的，是谁手里有更硬的证据。</p>
+<p>同档对手变多之后，下一段竞争落在谁能把现场证据变成行业通用语言。</p>
 
 <h3>二 · 八个坐标排成一张盘：先分证据等级，再看行业位置</h3>
 <p>把八个坐标排在一起看，银河通用在资本、出货、收入三项硬数据都进了前排；B站、抖音样本都排第 5，微博粉丝只有 1,422，约为智元的 1/87。强项在真实现场，短板在可被搜索、可被转发的公众入口。</p>
-<p>估值、出货、收入能进同一张榜，因为口径硬，来自第三方报告或公开融资披露。内容平台、微博和资讯覆盖能横比，但只能算公开样本，代表平台上的可见度，不代表全网声量。微信生态、搜索与 AI 目前缺少稳定的公开时间序列。三类证据分开摆，没读数的格子留空，不硬凑成一张主观打分的雷达图。</p>
-<div class="ev-legend" aria-label="证据等级图例"><span class="ev-chip ev-a">A 第三方硬数据</span><span class="ev-chip ev-b">B 公开样本 · 可横比，不代表全网</span><span class="ev-chip ev-c">C 待建基线 · 暂无公开读数</span><span class="ev-chip ev-d">D 自有证据 · 不参与横评</span></div>
+<p>估值、出货、收入来自第三方报告或公开融资披露，口径硬，可以横比。内容平台、微博与资讯覆盖只代表平台上的可见度；微信生态、搜索与 AI 缺少公开时间序列；自有证据只作现场事实，不参与同业横评。没读数的格子留空，不硬凑主观打分的雷达图。</p>
+<div class="ev-summary" aria-label="八个坐标的证据构成">
+ <div class="ev-sum-item sa"><b>3</b><span>A 第三方硬数据<small>估值、出货、收入</small></span></div>
+ <div class="ev-sum-item sb"><b>2</b><span>B 公开样本<small>不代表全网声量</small></span></div>
+ <div class="ev-sum-item sc"><b>2</b><span>C 待建基线<small>微信生态、搜索与 AI</small></span></div>
+ <div class="ev-sum-item sd"><b>1</b><span>D 自有证据<small>不参与同业横评</small></span></div>
+ <p class="ev-summary-note"><b>5 项可横向比较</b> · 2 项先建基线 · 1 项只作现场事实。空白坐标保留，不用主观打分补齐。</p>
+</div>
 
 <div class="ev-grid ev-g3">
  <div class="ev-card rv"><div class="ev-top"><span class="ev-chip ev-a">A · 第三方硬数据</span><span class="ev-src">2026-11 公开口径</span></div><h4>资本与估值</h4><div class="ev-main">200+<small>亿元</small></div><p class="ev-desc">私募估值处于 200 亿元以上档。智元约 500 亿元；智平方、自变量同在 200 亿元以上，星海图 200 亿元。苏度为 2026-04 的 134 亿元口径。</p></div>
@@ -2939,6 +2949,26 @@ body.w39 .wrap>section:not(.aimp) .card:hover{transform:none}
 .js .ev-chart.in .ev-fill{transform:scaleX(1)}
 .js .ev-chart .ev-lolli-dot{opacity:0;transform:scale(.35);transition:opacity .25s ease,transform .55s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--bi,0)*55ms + 150ms)}
 .js .ev-chart.in .ev-lolli-dot{opacity:1;transform:scale(1)}
+.ix-insights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 0}
+.ix-insight{border-left:2px solid var(--accent);background:#F7F9FC;padding:10px 12px}
+.ix-insight .ix-tag{display:block;font-size:10px;letter-spacing:.12em;color:var(--accent);font-weight:700;margin-bottom:4px}
+.ix-insight b{display:block;font-size:14px;color:var(--ink);font-weight:700;line-height:1.4}
+.ix-insight em{display:block;font-style:normal;font-size:11px;color:var(--text-2);line-height:1.55;margin-top:2px}
+.ev-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:22px 0 18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.ev-sum-item{display:flex;align-items:baseline;gap:8px;padding:0 12px;border-right:1px solid var(--line);min-width:0}
+.ev-sum-item:nth-child(4){border-right:0}
+.ev-sum-item b{font-family:var(--serif);font-size:26px;line-height:1;color:var(--ink);font-weight:600}
+.ev-sum-item span{font-size:11px;line-height:1.45;color:var(--text-2)}
+.ev-sum-item small{display:block;font-size:10px;color:var(--text-3)}
+.ev-sum-item.sa b{color:#1F4FD8}.ev-sum-item.sb b{color:#9A6A1A}.ev-sum-item.sc b{color:#6B7280}.ev-sum-item.sd b{color:#1E7A56}
+.ev-summary-note{grid-column:1/-1;font-size:11px;color:var(--text-3);margin:10px 0 0;padding:0 12px}
+@media(max-width:680px){
+ .ix-insights{grid-template-columns:minmax(0,1fr)}
+ .ev-summary{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}
+ .ev-sum-item:nth-child(2){border-right:0}
+ .ev-sum-item{padding:0 10px}
+ .ev-summary-note{padding:0 10px}
+}
 @media(max-width:680px){.ev-axis,.ev-lolli-row{grid-template-columns:78px minmax(0,1fr) 58px}}
 @media(prefers-reduced-motion:reduce){
  .js .ev-chart .ev-fill{transform:none;transition:none}
