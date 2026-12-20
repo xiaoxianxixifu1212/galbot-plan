@@ -5588,15 +5588,14 @@ body.w39 .tw::-webkit-scrollbar-thumb{background:rgba(34,64,111,.25);border-radi
     nav.className='sidx'; nav.setAttribute('aria-label','本章小节');
     var lab=document.createElement('span'); lab.className='sidx-t';
     var secNoLab=/^\d{2}$/.test(nums[si]||'')?nums[si]:'';
-    lab.textContent='本章 '+hs.length+' 节'+(secNoLab?' · '+secNoLab+'.1–'+secNoLab+'.'+hs.length:''); nav.appendChild(lab);
+    lab.textContent='本章 '+hs.length+' 节'; nav.appendChild(lab);
     hs.forEach(function(h,i){
       if(!h.id) h.id=(s.id||('sec'+si))+'-h'+(i+1);
       var a=document.createElement('a'); a.href='#'+h.id;
-      var secNo=/^\d{2}$/.test(nums[si]||'')?nums[si]:'';
       var txt=h.textContent.replace(/\s+/g,' ').trim().replace(/^\d{2}\.\d+\s*/,'').replace(/^[一二三四五六七八九十]{1,3}\s*[·、.]\s*/,'');
-      if(txt.length>24) txt=txt.slice(0,24)+'…';
-      var n=document.createElement('i'); n.textContent=secNo?(secNo+'.'+(i+1)):(i+1);
-      a.appendChild(n); a.appendChild(document.createTextNode(txt));
+      var ci=txt.indexOf('：'); if(ci>0&&ci<=12) txt=txt.slice(0,ci);
+      if(txt.length>12) txt=txt.slice(0,12)+'…';
+      a.appendChild(document.createTextNode(txt));
       nav.appendChild(a);
     });
     head.parentNode.insertBefore(nav, head.nextSibling);
@@ -5983,5 +5982,25 @@ body.w39 .sidx-t{letter-spacing:.06em}
 }
 </style>
 
+<style id="v222-index">
+/* v222：小节索引改为轻量导航行，去掉重复编号与卡片底，只留短标签 */
+.sidx{display:flex;flex-wrap:wrap;align-items:baseline;gap:0;margin:18px 0 0;padding:9px 0 10px;background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0}
+.sidx-t{flex:0 0 auto;margin:0 10px 3px 0;padding:0;background:transparent;font-size:10.5px;letter-spacing:.12em;color:var(--text-3)}
+.sidx a{display:inline;padding:2px 0;background:transparent;border:0;border-radius:0;font-size:12.5px;line-height:1.85;color:var(--text-2);text-decoration:none}
+.sidx a+a::before{content:"·";margin:0 7px;color:#AEB7C4;pointer-events:none}
+.sidx a:hover{color:var(--accent);background:transparent;text-decoration:underline;text-underline-offset:3px}
+body.w39 .aimp .sidx{background:transparent!important;border-color:rgba(255,255,255,.14)!important;border-left:0!important;border-right:0!important}
+body.w39 .aimp .sidx-t{color:#E8C07A!important;background:transparent!important;letter-spacing:.1em!important}
+body.w39 .aimp .sidx a{color:#D8D2C6!important;background:transparent!important;border:0!important;padding:2px 0!important}
+body.w39 .aimp .sidx a:hover{color:#fff!important}
+body.w39 .aimp .sidx a+a::before{color:rgba(216,210,198,.45)}
+@media(max-width:640px){
+  body.w39 .sidx{flex-wrap:wrap!important;padding:9px 0 10px!important;gap:0!important}
+  body.w39 .sidx-t{flex:0 0 auto!important;width:auto!important;margin:0 10px 2px 0!important;font-size:10.5px!important}
+  body.w39 .sidx a{flex:0 0 auto;min-height:0!important;padding:2px 0!important;font-size:12px!important;line-height:1.75!important;white-space:normal}
+  body.w39 .sidx a+a::before{margin:0 5px}
+}
+@media print{.sidx{border-color:#bbb!important}.sidx a{color:#333!important}}
+</style>
 </body>
 </html>
